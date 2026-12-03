@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-02T13:21:23.630Z",
+  "lastChecked": "2026-12-03T13:28:09.784Z",
   "summary": {
     "status": "Review Needed",
     "changedCount": 1,
@@ -128,7 +128,7 @@
       ],
       "status": "Watched",
       "title": "Complying with the Telemarketing Sales Rule | Federal Trade Commission",
-      "hash": "e64dd784ec47d46d",
+      "hash": "75418db9ef1ee487",
       "changedSinceLastRun": true,
       "matchedTopics": [
         "telemarketing",
