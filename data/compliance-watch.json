@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-10T12:47:34.999Z",
+  "lastChecked": "2026-12-11T12:40:04.230Z",
   "summary": {
     "status": "Review Needed",
     "changedCount": 2,
@@ -128,7 +128,7 @@
       ],
       "status": "Watched",
       "title": "Complying with the Telemarketing Sales Rule | Federal Trade Commission",
-      "hash": "479a9b6541e62a23",
+      "hash": "403881987ac61ae9",
       "changedSinceLastRun": true,
       "matchedTopics": [
         "telemarketing",
@@ -152,7 +152,7 @@
       ],
       "status": "Watched",
       "title": "The lead-generation bait-and-switch | Consumer Advice",
-      "hash": "94eaa16c337636cc",
+      "hash": "5e9f3f363e3f4cbb",
       "changedSinceLastRun": true,
       "matchedTopics": [
         "bait-and-switch",
