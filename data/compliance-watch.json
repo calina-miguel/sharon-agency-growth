@@ -1,9 +1,9 @@
 {
-  "lastChecked": "2026-12-30T11:52:56.602Z",
+  "lastChecked": "2026-12-31T11:54:00.953Z",
   "summary": {
     "status": "Review Needed",
-    "changedCount": 1,
-    "note": "1 monitored source changed since the last run. Review before updating acquisition copy or automation."
+    "changedCount": 2,
+    "note": "2 monitored sources changed since the last run. Review before updating acquisition copy or automation."
   },
   "recommendations": [
     "Separate insurance customer acquisition from sales agent recruiting so each page, ad, and consent path has a clear purpose.",
@@ -128,8 +128,8 @@
       ],
       "status": "Watched",
       "title": "Complying with the Telemarketing Sales Rule | Federal Trade Commission",
-      "hash": "e3a8b742a8ac0623",
-      "changedSinceLastRun": false,
+      "hash": "2db5a2394466a68c",
+      "changedSinceLastRun": true,
       "matchedTopics": [
         "telemarketing",
         "lead generator",
@@ -152,7 +152,7 @@
       ],
       "status": "Watched",
       "title": "The lead-generation bait-and-switch | Consumer Advice",
-      "hash": "fb99edc232ce40fa",
+      "hash": "2d7b6944be524e34",
       "changedSinceLastRun": true,
       "matchedTopics": [
         "bait-and-switch",
